@@ -5,7 +5,7 @@ pyvips-binary==8.16.0
 pyvips==2.2.3
 torch==2.5.1
 transformers==4.44.0
-gradio==4.38.1
+gradio==6.15.0
 
 # Needed for running evals
 datasets==3.2.0
